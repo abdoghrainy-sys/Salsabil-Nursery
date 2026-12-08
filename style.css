@@ -344,7 +344,7 @@ button {
 }
 
 .logo-icon {
-  width: 44px;
+  width: 100px;
   height: 44px;
   background: linear-gradient(135deg, var(--primary), #2d9f63);
   color: #fff;
