@@ -1,0 +1,872 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0">
+  <meta name="theme-color" content="#185a37">
+  <meta name="description"
+    content="مشتل سلسبيل - أجود أنواع الشتلات ونباتات الزينة والأشجار المثمرة في القويعة وطرابلس. توصيل سريع لباب حوشك واستفسار فوري عبر الواتساب.">
+  <meta name="keywords"
+    content="مشتل سلسبيل, مشتل القويعة, مشاتل طرابلس, شتلات ليبيا, نباتات زينة طرابلس, شجر مثمر ليبيا, زهور القويعة">
+
+  <title>مشتل سلسبيل | القويعة - طرابلس</title>
+
+  <!-- Google Fonts: Cairo & Tajawal -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&family=Tajawal:wght@400;500;700;900&display=swap"
+    rel="stylesheet">
+
+  <!-- FontAwesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+  <!-- Top Announcement Bar -->
+  <div class="top-banner">
+    <div class="container top-banner-content">
+      <div class="banner-text">
+        <span class="badge-pulse"></span>
+        <span>🌿 مرحبتين بيك في <strong>مشتل سلسبيل</strong> | شتلات أصلية وتوصيل يومي داخل <strong>القويعة وطرابلس</strong> 🚚</span>
+      </div>
+      <div class="banner-contact">
+        <a href="tel:+218931767975" class="top-link" data-phone-link>
+          <i class="fa-solid fa-phone"></i> <span data-phone-text dir="ltr">0931767975</span>
+        </a>
+        <a href="#location-section" class="top-link">
+          <i class="fa-solid fa-location-dot"></i> القويعة - شرق طرابلس
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Header / Navigation -->
+  <header class="main-header" id="header">
+    <div class="container nav-wrapper">
+      <!-- Logo -->
+      <a href="#hero" class="brand-logo">
+        <div class="logo-icon">
+          <i class="fa-solid fa-seedling"></i>
+        </div>
+        <div class="logo-text">
+          <span class="logo-title">مشتل <strong>سلسبيل</strong></span>
+          <span class="logo-sub">القويعة &bull; طرابلس</span>
+        </div>
+      </a>
+
+      <!-- Desktop Nav Links -->
+      <nav class="nav-menu" id="navMenu" aria-label="التنقل الرئيسي">
+        <a href="#hero" class="nav-link active"><i class="fa-solid fa-house"></i> الرئيسية</a>
+        <a href="#catalog" class="nav-link"><i class="fa-solid fa-leaf"></i> الشتلات والنباتات</a>
+        <a href="#why-us" class="nav-link"><i class="fa-solid fa-award"></i> ميزاتنا</a>
+        <a href="#care-guide" class="nav-link"><i class="fa-solid fa-hand-holding-droplet"></i> نصائح الزراعة</a>
+        <a href="#location-section" class="nav-link"><i class="fa-solid fa-map-location-dot"></i> موقعنا وفروعنا</a>
+        <a href="#faq" class="nav-link"><i class="fa-solid fa-circle-question"></i> الأسئلة</a>
+      </nav>
+
+      <!-- Nav Actions -->
+      <div class="header-actions">
+        <button type="button" class="action-btn" id="searchToggleBtn" aria-label="بحث في المشتل">
+          <i class="fa-solid fa-magnifying-glass"></i>
+        </button>
+
+        <button type="button" class="action-btn cart-btn" id="cartOpenBtn" aria-label="سلة الاستفسار">
+          <i class="fa-solid fa-basket-shopping"></i>
+          <span class="cart-badge" id="cartCountBadge">0</span>
+        </button>
+
+        <a href="https://wa.me/218931767975?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%AA%D9%8A%D9%86%20%D8%AE%D9%88%D8%AA%D9%8A%20%D9%81%D9%8A%20%D9%85%D8%B4%D8%AA%D9%84%20%D8%B3%D9%84%D8%B3%D8%A8%D9%8A%D9%84%D8%8C%20%D9%86%D8%A8%D9%8A%20%D9%86%D8%B3%D8%AA%D9%81%D8%B3%D8%B1%20%D8%B9%D9%84%D9%89%20%D8%A7%D9%84%D8%B4%D8%AA%D9%84%D8%A7%D8%AA"
+          target="_blank" rel="noopener" class="btn btn-whatsapp-header" data-whatsapp-link>
+          <i class="fa-brands fa-whatsapp"></i>
+          <span class="btn-text">واتساب المشتل</span>
+        </a>
+
+        <button type="button" class="mobile-toggle-btn" id="mobileMenuBtn" aria-label="فتح القائمة" aria-expanded="false">
+          <span class="bar"></span>
+          <span class="bar"></span>
+          <span class="bar"></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Drawer Menu (Slide-in) -->
+  <div class="drawer-overlay" id="drawerOverlay"></div>
+  <aside class="mobile-drawer" id="mobileDrawer" aria-label="قائمة الجوال">
+    <div class="drawer-header">
+      <div class="drawer-brand">
+        <i class="fa-solid fa-seedling"></i>
+        <span>مشتل سلسبيل</span>
+      </div>
+      <button type="button" class="drawer-close-btn" id="drawerCloseBtn" aria-label="إغلاق القائمة">&times;</button>
+    </div>
+    <div class="drawer-body">
+      <div class="drawer-location-tag">
+        <i class="fa-solid fa-location-dot"></i>
+        <span>خدمة أهالي القويعة وطرابلس الكبرى</span>
+      </div>
+      <nav class="drawer-links">
+        <a href="#hero" class="drawer-link"><i class="fa-solid fa-house"></i> الرئيسية</a>
+        <a href="#catalog" class="drawer-link"><i class="fa-solid fa-leaf"></i> معرض الشتلات والنباتات</a>
+        <a href="#why-us" class="drawer-link"><i class="fa-solid fa-award"></i> علاش مشتل سلسبيل؟</a>
+        <a href="#care-guide" class="drawer-link"><i class="fa-solid fa-hand-holding-droplet"></i> نصائح جو بلادنا</a>
+        <a href="#location-section" class="drawer-link"><i class="fa-solid fa-map-location-dot"></i> موقعنا في القويعة وطرابلس</a>
+        <a href="#reviews" class="drawer-link"><i class="fa-solid fa-comments"></i> كلام زبائننا وتريسنا</a>
+        <a href="#faq" class="drawer-link"><i class="fa-solid fa-circle-question"></i> أسئلة شائعة</a>
+      </nav>
+      <div class="drawer-footer">
+        <p class="drawer-phone"><i class="fa-solid fa-phone"></i> اتصل بينا: <span data-phone-text dir="ltr">0931767975</span></p>
+        <a href="https://wa.me/218931767975" target="_blank" rel="noopener" class="btn btn-whatsapp w-100" data-whatsapp-link>
+          <i class="fa-brands fa-whatsapp"></i> راسلنا واتساب طوالي
+        </a>
+      </div>
+    </div>
+  </aside>
+
+  <!-- Inline Search Modal / Overlay -->
+  <div class="search-overlay" id="searchOverlay">
+    <div class="search-modal-box">
+      <div class="search-input-wrap">
+        <i class="fa-solid fa-magnifying-glass search-icon"></i>
+        <input type="text" id="globalSearchInput"
+          placeholder="اكتب اسم النبتة (مثلاً: مانجو، تويا، مونستيرا، جهنمية)..." autocomplete="off">
+        <button type="button" id="searchCloseBtn" class="search-close" aria-label="إغلاق البحث">&times;</button>
+      </div>
+      <div class="search-hints">
+        <span>أكثر بحثاً:</span>
+        <button type="button" class="hint-tag" data-search="منجة">المانجو المصرية</button>
+        <button type="button" class="hint-tag" data-search="تويا">التويا</button>
+        <button type="button" class="hint-tag" data-search="فيكس">فيكس بنجامينا</button>
+        <button type="button" class="hint-tag" data-search="مونستيرا">مونستيرا</button>
+        <button type="button" class="hint-tag" data-search="سرو">السرو الإيطالي</button>
+        <button type="button" class="hint-tag" data-search="ليموني">سرو ليموني</button>
+        <button type="button" class="hint-tag" data-search="نخل">النخل الملوكي</button>
+        <button type="button" class="hint-tag" data-search="جهنمية">الجهنمية</button>
+        <button type="button" class="hint-tag" data-search="ورد">ورد</button>
+      </div>
+    </div>
+  </div>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero-section" id="hero">
+      <div class="hero-background-art"></div>
+      <div class="container hero-content">
+        <div class="hero-text-col">
+          <div class="hero-badge">
+            <i class="fa-solid fa-heart"></i>
+            <span>مرحبتين بيكم في مشتل الخضار والجمال</span>
+          </div>
+          <h1 class="hero-title">
+            خضّر حوشك ومزرعتك <br>
+            <span class="highlight-text">بأجود شتلات مشتلنا</span> 🌿
+          </h1>
+          <p class="hero-desc">
+            من قلب <strong>القويعة</strong> لعند باب حوشك في <strong>طرابلس وضواحيها</strong>.. شجر مثمر، حمضيات، زهور
+            زينة داخلية وخارجية، وأحواض وتربة بصحة تسرّ الخاطر. استفسر عن أي شتلة مباشرة عبر الواتساب!
+          </p>
+
+          <!-- Quick Location highlights -->
+          <div class="hero-location-pills">
+            <div class="loc-pill">
+              <i class="fa-solid fa-location-dot"></i>
+              <span>المشتل الرئيسي: <strong>القويعة (شرق طرابلس)</strong></span>
+            </div>
+            <div class="loc-pill">
+              <i class="fa-solid fa-truck-fast"></i>
+              <span>توصيل سريع: <strong>لكل مناطق طرابلس الكبرى</strong></span>
+            </div>
+          </div>
+
+          <!-- Hero CTAs -->
+          <div class="hero-buttons">
+            <a href="#catalog" class="btn btn-primary btn-lg">
+              <i class="fa-solid fa-leaf"></i> تصفح شتلاتنا توا
+            </a>
+            <a href="#location-section" class="btn btn-outline-white btn-lg">
+              <i class="fa-solid fa-compass"></i> موقعنا في القويعة
+            </a>
+            <a href="https://wa.me/218931767975?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D9%86%D8%A8%D9%8A%20%D9%86%D8%B3%D8%AA%D9%81%D8%B3%D8%B1%20%D8%B9%D9%86%20%D8%B4%D8%AA%D9%84%D8%A7%D8%AA%20%D9%85%D8%B4%D8%AA%D9%84%20%D8%B3%D9%84%D8%B3%D8%A8%D9%8A%D9%84"
+              target="_blank" rel="noopener" class="btn btn-whatsapp-hero btn-lg" data-whatsapp-link>
+              <i class="fa-brands fa-whatsapp"></i> استفسر واتساب
+            </a>
+          </div>
+
+          <!-- Trust Badges -->
+          <div class="hero-trust-row">
+            <div class="trust-item">
+              <i class="fa-solid fa-circle-check"></i>
+              <span>شتلات صحيحة ومطعّمة</span>
+            </div>
+            <div class="trust-item">
+              <i class="fa-solid fa-hand-holding-dollar"></i>
+              <span>الدفع عند الاستلام كاش/سداد</span>
+            </div>
+            <div class="trust-item">
+              <i class="fa-solid fa-shield-halved"></i>
+              <span>ضمان سلامة النبتة</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Hero Card (Clean Image without heavy overlays) -->
+        <div class="hero-visual-col">
+          <div class="hero-card-featured">
+            <div class="hero-image-wrapper">
+              <img src="images/hero-nursery.webp" alt="نباتات وشتلات مشتل سلسبيل القويعة وطرابلس" class="hero-main-img"
+                loading="eager" fetchpriority="high">
+            </div>
+            <div class="hero-card-highlights">
+              <span class="hero-mini-pill"><i class="fa-solid fa-sun"></i> 100% ملائمة لجو ليبيا</span>
+              <span class="hero-mini-pill"><i class="fa-solid fa-truck-ramp-box"></i> توصيل طرابلس والقويعة</span>
+            </div>
+            <div class="hero-card-footer">
+              <div class="card-caption">
+                <h4>مشتل سلسبيل - القويعة</h4>
+                <p>عطاء أرضنا، وخضار يسر العين والقلب 💚</p>
+              </div>
+              <a href="#catalog" class="btn-circle-action" aria-label="انتقل للكاتالوج">
+                <i class="fa-solid fa-arrow-down"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Service Area Banner -->
+    <section class="delivery-coverage-banner">
+      <div class="container coverage-grid">
+        <div class="coverage-box">
+          <div class="cov-icon"><i class="fa-solid fa-warehouse"></i></div>
+          <div class="cov-info">
+            <h3>المقر الرئيسي (القويعة)</h3>
+            <p>مشتل سلسبيل - القويعة (على الطريق الساحلي، شرق طرابلس). تفضلوا بزيارتنا واختاروا بأيديكم!</p>
+          </div>
+        </div>
+        <div class="coverage-box">
+          <div class="cov-icon"><i class="fa-solid fa-city"></i></div>
+          <div class="cov-info">
+            <h3>خدمة طرابلس وضواحيها</h3>
+            <p>تاجوراء، سوق الجمعة، عين زارة، جنزور، السياحية، بن عاشور، النوفليين، والهضبة توصيل سريع بنفس اليوم أو
+              ثاني يوم.</p>
+          </div>
+        </div>
+        <div class="coverage-box">
+          <div class="cov-icon"><i class="fa-solid fa-money-bill-transfer"></i></div>
+          <div class="cov-info">
+            <h3>دفع ساهل ومضمون</h3>
+            <p>ادفع كاش لما توصلك الشتلة وتعاينها بنفسك، أو تحويل مصرفي وخدمات تداول وسداد.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Catalog Section -->
+    <section class="catalog-section" id="catalog">
+      <div class="container">
+        <!-- Section Header -->
+        <div class="section-heading text-center">
+          <span class="section-tag"><i class="fa-solid fa-seedling"></i> كاتالوج مشتل سلسبيل</span>
+          <h2 class="section-title">شتلاتنا ونباتاتنا المختارة</h2>
+          <p class="section-subtitle">
+            كل شتلة مرباية بعناية تامة في تربة وجو القويعة، متعودة على شمس بلادنا ومقاومة للحرارة. اختر ما يعجبك واستفسر
+            عن التفاصيل عبر الواتساب!
+          </p>
+        </div>
+
+        <!-- Categories Filter Bar -->
+        <div class="category-filter-wrapper">
+          <div class="category-filter-scroll" id="categoryFilterContainer">
+            <button type="button" class="cat-pill active" data-category="all">
+              <i class="fa-solid fa-border-all"></i> الكل
+            </button>
+            <button type="button" class="cat-pill" data-category="fruit">
+              <i class="fa-solid fa-lemon"></i> أشجار مثمرة وحمضيات
+            </button>
+            <button type="button" class="cat-pill" data-category="indoor">
+              <i class="fa-solid fa-couch"></i> نباتات زينة داخلية (ظل)
+            </button>
+            <button type="button" class="cat-pill" data-category="outdoor">
+              <i class="fa-solid fa-tree"></i> أشجار وشجيرات خارجية
+            </button>
+            <button type="button" class="cat-pill" data-category="herbs">
+              <i class="fa-solid fa-spa"></i> أزهار ونباتات عطرية
+            </button>
+            <button type="button" class="cat-pill" data-category="supplies">
+              <i class="fa-solid fa-bucket"></i> أحواض وتربة وأسمدة
+            </button>
+          </div>
+        </div>
+
+        <!-- Search & Sorting Filter Row -->
+        <div class="filter-controls-row">
+          <div class="search-box-inline">
+            <i class="fa-solid fa-magnifying-glass"></i>
+            <input type="text" id="catalogSearchInput" placeholder="ابحث باسم الشتلة اللي تبيها..."
+              aria-label="بحث في الكاتالوج">
+            <button type="button" id="clearSearchBtn" class="clear-search-btn" title="مسح البحث" aria-label="مسح البحث">&times;</button>
+          </div>
+
+          <div class="sort-box-inline">
+            <label for="catalogSortSelect"><i class="fa-solid fa-arrow-down-short-wide"></i> ترتيب حسب:</label>
+            <select id="catalogSortSelect" class="form-select">
+              <option value="featured">المميز والأكثر طلباً</option>
+              <option value="name-asc">الاسم: أ - ي</option>
+              <option value="name-desc">الاسم: ي - أ</option>
+            </select>
+          </div>
+        </div>
+
+        <!-- Products Grid Container -->
+        <div class="products-grid" id="productsGrid">
+          <!-- Populated dynamically via script.js -->
+        </div>
+
+        <!-- Empty State (When no results found) -->
+        <div class="empty-state-card" id="catalogEmptyState" style="display: none;">
+          <div class="empty-icon"><i class="fa-solid fa-leaf"></i></div>
+          <h3>ما لقيناش الشتلة اللي تبحث عليها!</h3>
+          <p>جرّب تبحث باسم ثاني، أو تواصل معانا على الواتساب ونسألك تريس المشتل في القويعة ونوفروها ليك طوالي.</p>
+          <button type="button" class="btn btn-primary" id="resetFiltersBtn">عرض كل الشتلات</button>
+          <a href="https://wa.me/218931767975" target="_blank" rel="noopener" class="btn btn-whatsapp" data-whatsapp-link>
+            <i class="fa-brands fa-whatsapp"></i> اسألنا عالواتساب
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Why Choose Us -->
+    <section class="why-us-section" id="why-us">
+      <div class="container">
+        <div class="section-heading text-center">
+          <span class="section-tag"><i class="fa-solid fa-crown"></i> تريس المشتل</span>
+          <h2 class="section-title">علاش تختار مشتل سلسبيل؟</h2>
+          <p class="section-subtitle">خبرة سنين في القويعة وطرابلس، وشغل نظيف من القلب للأرض</p>
+        </div>
+
+        <div class="features-grid">
+          <div class="feature-card">
+            <div class="feature-icon-wrapper">
+              <i class="fa-solid fa-temperature-arrow-up"></i>
+            </div>
+            <h3>متعودة على شمس وجو طرابلس</h3>
+            <p>الشتلات مش مستوردة حديثاً وتذبل عليك في أول صيف؛ شتلاتنا مرباية ومتأقلمة في جو القويعة وطرابلس وتتحمل
+              الطقس الحار والرياح.</p>
+          </div>
+
+          <div class="feature-card">
+            <div class="feature-icon-wrapper">
+              <i class="fa-solid fa-hand-holding-hand"></i>
+            </div>
+            <h3>استشارة فلاحية وزراعية مجانية</h3>
+            <p>مش مجرد بيع وخلاص؛ نعطوك كيف تغرس، نوع السماد اللي يوالف تربتك، وكمية الري، وتقدر تراسلنا في أي وقت
+              وتورينا شجرتك.</p>
+          </div>
+
+          <div class="feature-card">
+            <div class="feature-icon-wrapper">
+              <i class="fa-brands fa-whatsapp"></i>
+            </div>
+            <h3>تواصل مباشر وعروض للمزارع</h3>
+            <p>تعامل مباشر من مشتلنا في القويعة بدون وسطاء عبر الواتساب، مع تجهيز طلبيات خاصة للمزارع والجنانات الكبيرة
+              والكميات.</p>
+          </div>
+
+          <div class="feature-card">
+            <div class="feature-icon-wrapper">
+              <i class="fa-solid fa-truck-fast"></i>
+            </div>
+            <h3>توصيل حذر وبكل أمانة</h3>
+            <p>سيارات مجهزة لنقل الشتلات بدون ما تتكسر العروق أو تطيح الأوراق، لعند مدخل حوشك في القويعة أو طرابلس.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Care Tips Section -->
+    <section class="care-guide-section" id="care-guide">
+      <div class="container">
+        <div class="care-guide-wrapper">
+          <div class="care-text-col">
+            <span class="section-tag"><i class="fa-solid fa-seedling"></i> نصائح تريس المشتل</span>
+            <h2 class="section-title">نصائح ذهبية لزراعة الشتلات في جو القويعة وطرابلس</h2>
+            <p class="section-desc">
+              مناخنا دافئ ومميز، بس يبي شوية رعاية ووعي عشان الشجرة تثمر والجنان ينور:
+            </p>
+
+            <div class="tips-accordion">
+              <div class="tip-item active">
+                <button type="button" class="tip-header" aria-expanded="true">
+                  <span class="tip-title-box">
+                    <i class="fa-solid fa-clock"></i>
+                    <span>أفضل وقت للغرس والسقي في الصيف</span>
+                  </span>
+                  <i class="fa-solid fa-chevron-down tip-toggle-icon"></i>
+                </button>
+                <div class="tip-body">
+                  <p>اغرس ديما في العشية وقت تكسر الشمس (بعد صلاة العصر)، واسقي في الصبح بدري أو في الليل عشان المية ما
+                    تتبخرش وما تحرقش الجذور بفعل حرارة الشمس.</p>
+                </div>
+              </div>
+
+              <div class="tip-item">
+                <button type="button" class="tip-header" aria-expanded="false">
+                  <span class="tip-title-box">
+                    <i class="fa-solid fa-droplet"></i>
+                    <span>طريقة ري الحمضيات والزيتون في تربة طرابلس والقويعة</span>
+                  </span>
+                  <i class="fa-solid fa-chevron-down tip-toggle-icon"></i>
+                </button>
+                <div class="tip-body">
+                  <p>الحمضيات تبي ري منتظم بدون غرق؛ دير حوض داير ما يدور على الجذع وما تخليش المية تلامس ساق الشجرة
+                    مباشرة لتفادي التعفن والتصمغ.</p>
+                </div>
+              </div>
+
+              <div class="tip-item">
+                <button type="button" class="tip-header" aria-expanded="false">
+                  <span class="tip-title-box">
+                    <i class="fa-solid fa-house-chimney-window"></i>
+                    <span>نباتات الزينة الداخلية (المونستيرا والبوتس)</span>
+                  </span>
+                  <i class="fa-solid fa-chevron-down tip-toggle-icon"></i>
+                </button>
+                <div class="tip-body">
+                  <p>حطها في مكان فيه إضاءة شمس قوية مش مباشرة (جنب روشان مشمس مع ستارة خفيفة)، وما تسقيها إلا لما تجف
+                    أول 2-3 سم من وجه التربة.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="care-visual-col">
+            <div class="care-image-card">
+              <div class="care-img-wrap">
+                <img src="images/nursery-banner.webp" alt="العناية بالشتلات في مشتل سلسبيل" loading="lazy">
+              </div>
+              <div class="care-card-quote">
+                <i class="fa-solid fa-quote-right quote-icon"></i>
+                <p>«الزرع والشتلة تبي الصبر والنية الصافية.. اسقيها بمحبة تعطيك خضار وثمر يسعد العيلة»</p>
+                <span>— عمّك عبد السلام، مشتل سلسبيل القويعة</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Location & Contact Section -->
+    <section class="location-section" id="location-section">
+      <div class="container">
+        <div class="section-heading text-center">
+          <span class="section-tag"><i class="fa-solid fa-map-pin"></i> شرفونا بزيارتكم</span>
+          <h2 class="section-title">موقع مشتل سلسبيل ومناطق التوصيل</h2>
+          <p class="section-subtitle">
+            نحن قريبين منك، سواء تحب تشرفنا في المشتل بالقويعة أو نجيبولك طلبك لعند دارك في طرابلس
+          </p>
+        </div>
+
+        <div class="location-grid">
+          <!-- Info Details Card -->
+          <div class="location-info-card">
+            <div>
+              <div class="loc-card-header">
+                <div class="loc-pin-icon"><i class="fa-solid fa-location-dot"></i></div>
+                <div>
+                  <h3>المشتل الرئيسي - القويعة</h3>
+                  <p>القويعة، على الطريق الساحلي الرئيسي (شرق طرابلس)</p>
+                </div>
+              </div>
+
+              <div class="loc-details-list">
+                <div class="loc-detail-row">
+                  <div class="detail-icon"><i class="fa-solid fa-clock"></i></div>
+                  <div>
+                    <strong>أوقات العمل واستقبال الزوار:</strong>
+                    <p>يومياً من الساعة 8:00 صباحاً لعند مغرب الشمس.<br>يوم الجمعة: نفتحوا بعد صلاة الجمعة.</p>
+                  </div>
+                </div>
+
+                <div class="loc-detail-row">
+                  <div class="detail-icon"><i class="fa-solid fa-truck-ramp-box"></i></div>
+                  <div>
+                    <strong>توصيل طرابلس والقويعة:</strong>
+                    <p>توصيل يومي إلى: القويعة، القره بوللي، تاجوراء، سوق الجمعة، طرابلس المركز، السياحية، عين زارة،
+                      جنزور، وكافة الضواحي.</p>
+                  </div>
+                </div>
+
+                <div class="loc-detail-row">
+                  <div class="detail-icon"><i class="fa-solid fa-phone-volume"></i></div>
+                  <div>
+                    <strong>رقم الهاتف والواتساب الرسمي:</strong>
+                    <p class="phone-numbers">
+                      <a href="tel:+218931767975" data-phone-link>
+                        <i class="fa-solid fa-phone"></i> <span data-phone-text dir="ltr">0931767975</span>
+                      </a>
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Action buttons -->
+            <div class="loc-card-actions">
+              <a href="https://maps.google.com/?q=Al-Quway'ah,Tripoli,Libya" target="_blank" rel="noopener"
+                class="btn btn-primary w-100">
+                <i class="fa-solid fa-diamond-turn-right"></i> افتح موقع القويعة على خرائط Google
+              </a>
+              <a href="https://wa.me/218931767975?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%AA%D9%8A%D9%86%20%D9%86%D8%A8%D9%8A%20%D9%84%D9%88%D9%83%D9%8A%D8%B4%D9%86%20%D9%85%D8%B4%D8%AA%D9%84%20%D8%B3%D9%84%D8%B3%D8%A8%D9%8A%D9%84%20%D9%81%D9%8A%20%D8%A7%D9%84%D9%82%D9%88%D9%8A%D8%B9%D8%A9"
+                target="_blank" rel="noopener" class="btn btn-whatsapp w-100" data-whatsapp-link>
+                <i class="fa-brands fa-whatsapp"></i> اطلب اللوكيشن واتساب
+              </a>
+            </div>
+          </div>
+
+          <!-- Interactive Map Card -->
+          <div class="map-card-wrapper">
+            <div class="map-container">
+              <iframe title="موقع مشتل سلسبيل القويعة طرابلس"
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d107380.73010419356!2d13.350815557762635!3d32.84651336440232!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x13a886f328f6805b%3A0xb36f2ec1a19fb0e5!2sTripoli%2C%20Libya!5e0!3m2!1sen!2sly!4v1700000000000!5m2!1sen!2sly"
+                width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade">
+              </iframe>
+              <div class="map-overlay-badge">
+                <i class="fa-solid fa-tree"></i>
+                <div>
+                  <strong>مشتل سلسبيل</strong>
+                  <span>القويعة - طرابلس</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Reviews Section -->
+    <section class="reviews-section" id="reviews">
+      <div class="container">
+        <div class="section-heading text-center">
+          <span class="section-tag"><i class="fa-solid fa-comments"></i> شهادات نعتزوا بيها</span>
+          <h2 class="section-title">شن يقولوا زبائننا في طرابلس والقويعة؟</h2>
+          <p class="section-subtitle">ثقة أهالينا هي رأس مالنا ونجاحنا الحقيقي</p>
+        </div>
+
+        <div class="reviews-grid">
+          <div class="review-card">
+            <div class="review-stars">
+              <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+            </div>
+            <p class="review-text">
+              «بارك الله فيكم يا تريس سلسبيل. خديت منكم شتلات ليمون وزيتون للمزرعة في القويعة، ما شاء الله الشجر ناضض
+              ومقاوم وخدمة التوصيل سريعة وتعامل راقي جداً.»
+            </p>
+            <div class="reviewer-meta">
+              <div class="avatar-circle">م.ق</div>
+              <div>
+                <h4 class="reviewer-name">مفتاح القريتلي</h4>
+                <span class="reviewer-location"><i class="fa-solid fa-location-dot"></i> القويعة</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="review-card">
+            <div class="review-stars">
+              <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+            </div>
+            <p class="review-text">
+              «طلبت نباتات زينة داخلية لحوشي في تاجوراء وطرابلس، وصلتني مغلفة ومحافظة على نظافتها وورقها يلمع. التعامل
+              مريح وسهل جداً.»
+            </p>
+            <div class="reviewer-meta">
+              <div class="avatar-circle">ف.ط</div>
+              <div>
+                <h4 class="reviewer-name">فاطمة الطرابلسي</h4>
+                <span class="reviewer-location"><i class="fa-solid fa-location-dot"></i> تاجوراء / طرابلس</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="review-card">
+            <div class="review-stars">
+              <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+            </div>
+            <p class="review-text">
+              «أحسن معاملة وأمانة، شريت ياسمين عراقي وفيكس، عطوني نصائح كيف نسقيهم وسماد مجاني مع الطلبية. مشتل سلسبيل
+              رقم واحد في المنطقة بلا منازع.»
+            </p>
+            <div class="reviewer-meta">
+              <div class="avatar-circle">ع.م</div>
+              <div>
+                <h4 class="reviewer-name">عبد الرؤوف المبروك</h4>
+                <span class="reviewer-location"><i class="fa-solid fa-location-dot"></i> سوق الجمعة - طرابلس</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="faq-section" id="faq">
+      <div class="container">
+        <div class="section-heading text-center">
+          <span class="section-tag"><i class="fa-solid fa-circle-question"></i> سؤال وجواب</span>
+          <h2 class="section-title">الأسئلة اللي ديما يطرحوها زبائننا</h2>
+          <p class="section-subtitle">إجابات واضحة بلهجتنا لكل ما يدور في بالك</p>
+        </div>
+
+        <div class="faq-accordion-container" id="faqAccordion">
+          <div class="faq-card">
+            <button type="button" class="faq-trigger" aria-expanded="false">
+              <span>كيف نستفسر ونطلب وهل التوصيل يوصل لعند باب الحوش؟</span>
+              <i class="fa-solid fa-chevron-down faq-icon"></i>
+            </button>
+            <div class="faq-content">
+              <p>إيه نعم يا خوي، تختار الشتلات اللي تعجبك في الموقع وتضيفها لسلة الاستفسار أو تضغط زر الواتساب طوالي،
+                وبعدها نوضحولك المقاسات والأسعار المتوفرة ونوصلولك الطلب لعند باب حوشك أو مزرعتك في طرابلس والقويعة.</p>
+            </div>
+          </div>
+
+          <div class="faq-card">
+            <button type="button" class="faq-trigger" aria-expanded="false">
+              <span>شن هي طرق الدفع المتوفرة عندكم؟</span>
+              <i class="fa-solid fa-chevron-down faq-icon"></i>
+            </button>
+            <div class="faq-content">
+              <p>الدفع ساهل ومريح: تدفع كاش لما توصلك الشتلة وتعاينها بعيونك، أو تخلص عبر الخدمات المصرفية الإلكترونية
+                (سداد، تداول، يسر باي، ومصرف الأمان) حسب رغبتك.</p>
+            </div>
+          </div>
+
+          <div class="faq-card">
+            <button type="button" class="faq-trigger" aria-expanded="false">
+              <span>نقدر نجي نختار بنفسي من مشتل القويعة؟</span>
+              <i class="fa-solid fa-chevron-down faq-icon"></i>
+            </button>
+            <div class="faq-content">
+              <p>يا مرحبتين بيك ويزيدنا شرف! أبواب المشتل مفتوحة يومياً في القويعة على الطريق الساحلي. تفضل شرب قهوتك
+                معانا وتفرج على كل الأصناف واختار الشتلة اللي تفرح خاطرك.</p>
+            </div>
+          </div>
+
+          <div class="faq-card">
+            <button type="button" class="faq-trigger" aria-expanded="false">
+              <span>هل الشتلات مضمونة وتعيش في حرارة وصيف ليبيا؟</span>
+              <i class="fa-solid fa-chevron-down faq-icon"></i>
+            </button>
+            <div class="faq-content">
+              <p>أكيد 100%! شتلاتنا كلها مرباية في أرض القويعة ومتأقلمة مع تربة وشمس وجو بلادنا. وفوق هذا نعطوك إرشادات
+                وتوجيهات كيف تسقيها وتعتني بيها، ولو صار أي عيب في النبتة من طرفنا نبدلوها ليك طوالي.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Pre-Footer Call to Action -->
+    <section class="cta-banner-section">
+      <div class="container cta-banner-inner">
+        <div class="cta-text">
+          <h2>تبي تخلّي حوشك جنة خضراء؟ 🌿</h2>
+          <p>تواصل مع تريس مشتل سلسبيل توا، وفريقنا في القويعة وطرابلس جاهز يخدمك بكل محبة وسرعة.</p>
+        </div>
+        <div class="cta-actions">
+          <a href="https://wa.me/218931767975?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%AA%D9%8A%D9%86%D8%8C%20%D9%86%D8%A8%D9%8A%20%D8%A7%D8%B3%D8%AA%D8%B4%D8%A7%D8%B1%D8%A9%20%D9%88%D8%B4%D8%AA%D9%84%D8%A7%D8%AA%20%D9%85%D9%86%20%D9%85%D8%B4%D8%AA%D9%84%20%D8%B3%D9%84%D8%B3%D8%A8%D9%8A%D9%84"
+            target="_blank" rel="noopener" class="btn btn-whatsapp btn-lg" data-whatsapp-link>
+            <i class="fa-brands fa-whatsapp"></i> تواصل معنا على الواتساب
+          </a>
+          <a href="tel:+218931767975" class="btn btn-outline-white btn-lg" data-phone-link>
+            <i class="fa-solid fa-phone"></i> اتصل هاتفياً: <span data-phone-text dir="ltr">0931767975</span>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="main-footer">
+    <div class="container footer-content">
+      <div class="footer-col brand-col">
+        <div class="footer-logo">
+          <i class="fa-solid fa-seedling"></i>
+          <span>مشتل سلسبيل</span>
+        </div>
+        <p class="footer-desc">
+          مشتل ليبي رائد في إنتاج وتربية الشتلات الزراعية ونباتات الزينة والأشجار المثمرة. مقرنا الرئيسي في القويعة،
+          ونخدم أهلنا في طرابلس الكبرى والقويعة وضواحيها.
+        </p>
+        <div class="social-links">
+          <a href="#" class="social-icon" aria-label="فيسبوك"><i class="fa-brands fa-facebook-f"></i></a>
+          <a href="https://wa.me/218931767975" target="_blank" rel="noopener" class="social-icon" aria-label="واتساب"
+            data-whatsapp-link><i class="fa-brands fa-whatsapp"></i></a>
+          <a href="#" class="social-icon" aria-label="انستغرام"><i class="fa-brands fa-instagram"></i></a>
+          <a href="tel:+218931767975" class="social-icon" aria-label="هاتف" data-phone-link><i
+              class="fa-solid fa-phone"></i></a>
+        </div>
+      </div>
+
+      <div class="footer-col">
+        <h4 class="footer-heading">روابط سريعة</h4>
+        <ul class="footer-links-list">
+          <li><a href="#hero"><i class="fa-solid fa-angle-left"></i> الرئيسية</a></li>
+          <li><a href="#catalog"><i class="fa-solid fa-angle-left"></i> شتلات الحمضيات والأشجار</a></li>
+          <li><a href="#catalog"><i class="fa-solid fa-angle-left"></i> نباتات الزينة والظل</a></li>
+          <li><a href="#care-guide"><i class="fa-solid fa-angle-left"></i> دليل العناية بالزرع</a></li>
+          <li><a href="#location-section"><i class="fa-solid fa-angle-left"></i> موقعنا في القويعة</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4 class="footer-heading">مناطق التغطية والتوصيل</h4>
+        <ul class="footer-coverage-list">
+          <li><i class="fa-solid fa-check"></i> القويعة (المقر الرئيسي)</li>
+          <li><i class="fa-solid fa-check"></i> تاجوراء وسوق الجمعة</li>
+          <li><i class="fa-solid fa-check"></i> طرابلس المركز وحي الأندلس</li>
+          <li><i class="fa-solid fa-check"></i> عين زارة والفرناج وصلاح الدين</li>
+          <li><i class="fa-solid fa-check"></i> القره بوللي وجنزور والسياحية</li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4 class="footer-heading">ساعات العمل</h4>
+        <p class="footer-hours-text">
+          <i class="fa-solid fa-calendar-days"></i> يومياً طيلة أيام الأسبوع<br>
+          <i class="fa-solid fa-clock"></i> من 8:00 صباحاً حتى مغرب الشمس<br>
+          <i class="fa-solid fa-mosque"></i> الجمعة بعد الصلاة
+        </p>
+        <div class="footer-address-badge">
+          <i class="fa-solid fa-map-location-dot"></i>
+          <span>القويعة - الطريق الساحلي، ليبيا</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div class="container footer-bottom-flex">
+        <p class="copyright-text">
+          جميع الحقوق محفوظة &copy; <span id="currentYear">2026</span> <strong>مشتل سلسبيل</strong> - القويعة &bull;
+          طرابلس.
+        </p>
+        <p class="madewith">
+          صنع بكل فخر لأهلنا في ليبيا 🇱🇾 🌿
+        </p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Inquiry Basket Drawer (سلة الاستفسار عبر الواتساب) -->
+  <div class="cart-drawer-overlay" id="cartOverlay"></div>
+  <aside class="cart-drawer" id="cartDrawer" aria-label="سلة الاستفسار">
+    <div class="cart-header">
+      <div class="cart-title-wrap">
+        <i class="fa-solid fa-basket-shopping"></i>
+        <h3>سلة الاستفسار</h3>
+        <span class="cart-count-pill" id="drawerCartCount">0</span>
+      </div>
+      <button type="button" class="cart-close-btn" id="cartCloseBtn" aria-label="إغلاق السلة">&times;</button>
+    </div>
+
+    <!-- Delivery Area Selection (without prices) -->
+    <div class="delivery-area-picker">
+      <label for="deliveryAreaSelect"><i class="fa-solid fa-location-crosshairs"></i> حدد مكان الاستلام أو التوصيل:</label>
+      <select id="deliveryAreaSelect" class="form-select">
+        <option value="quwayah">القويعة (توصيل سريع)</option>
+        <option value="tripoli" selected>طرابلس وضواحيها (توصيل لباب الحوش)</option>
+        <option value="tajoura">تاجوراء والقره بوللي</option>
+        <option value="pickup">استلام شخصي من مشتل القويعة</option>
+      </select>
+    </div>
+
+    <div class="cart-items-container" id="cartItemsList">
+      <!-- Items dynamically populated via JS -->
+    </div>
+
+    <div class="cart-footer" id="cartFooter">
+      <div class="cart-summary-card">
+        <div class="summary-line total-line">
+          <span>عدد الشتلات المختارة:</span>
+          <strong id="cartTotalQty">0 شتلة</strong>
+        </div>
+        <p class="inquiry-price-note">
+          <i class="fa-brands fa-whatsapp"></i> الأسعار والمقاسات المتوفرة يتم توضيحها فوراً عبر الواتساب.
+        </p>
+      </div>
+
+      <div class="cart-customer-fields">
+        <input type="text" id="orderCustomerName" class="form-input" placeholder="اسمك الكريم (مثلاً: أحمد الزنتاني)"
+          required>
+        <input type="tel" id="orderCustomerPhone" class="form-input" placeholder="رقم هاتفك أو واتساب للتواصل"
+          required>
+        <input type="text" id="orderCustomerAddress" class="form-input"
+          placeholder="عنوانك التفصيلي (المنطقة والشارع أو قرب معلم)">
+      </div>
+
+      <div class="cart-checkout-actions">
+        <button type="button" class="btn btn-whatsapp-checkout w-100" id="sendWhatsAppOrderBtn">
+          <i class="fa-brands fa-whatsapp"></i> أرسل الاستفسار عبر الواتساب
+        </button>
+        <button type="button" class="btn btn-outline-danger w-100 mt-2" id="clearCartBtn">
+          <i class="fa-solid fa-trash-can"></i> تفريغ السلة
+        </button>
+      </div>
+    </div>
+  </aside>
+
+  <!-- Quick Plant Details Modal -->
+  <div class="modal-overlay" id="productModalOverlay">
+    <div class="product-modal-card" role="dialog" aria-modal="true" aria-label="تفاصيل الشتلة">
+      <button type="button" class="modal-close-btn" id="modalCloseBtn" aria-label="إغلاق التفاصيل">&times;</button>
+      <div class="modal-body-grid" id="modalProductBody">
+        <!-- Rendered by script.js -->
+      </div>
+    </div>
+  </div>
+
+  <!-- Mobile Bottom Sticky Navigation Bar -->
+  <nav class="mobile-bottom-nav" aria-label="شريط التنقل السفلي">
+    <a href="#hero" class="m-bottom-link active">
+      <i class="fa-solid fa-house"></i>
+      <span>الرئيسية</span>
+    </a>
+    <a href="#catalog" class="m-bottom-link">
+      <i class="fa-solid fa-leaf"></i>
+      <span>الشتلات</span>
+    </a>
+    <button type="button" class="m-bottom-link cart-link-btn" id="mBottomCartBtn">
+      <span class="icon-relative">
+        <i class="fa-solid fa-basket-shopping"></i>
+        <span class="m-cart-badge" id="mBottomCartBadge">0</span>
+      </span>
+      <span>سلة الاستفسار</span>
+    </button>
+    <a href="#location-section" class="m-bottom-link">
+      <i class="fa-solid fa-map-location-dot"></i>
+      <span>الموقع</span>
+    </a>
+    <a href="https://wa.me/218931767975?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%AA%D9%8A%D9%86%20%D9%85%D8%B4%D8%AA%D9%84%20%D8%B3%D9%84%D8%B3%D8%A8%D9%8A%D9%84"
+      target="_blank" rel="noopener" class="m-bottom-link highlight-wa" data-whatsapp-link>
+      <i class="fa-brands fa-whatsapp"></i>
+      <span>واتساب</span>
+    </a>
+  </nav>
+
+  <!-- Notification Toast Container -->
+  <div class="toast-container" id="toastContainer" aria-live="polite"></div>
+
+  <!-- Custom JavaScript -->
+  <script src="js/script.js"></script>
+</body>
+
+</html>
